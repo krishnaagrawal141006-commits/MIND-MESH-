@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { User, Bell, Shield, Palette, CreditCard, ChevronRight, Check } from "lucide-react"
+import { User, Bell, Shield, Palette, CreditCard, Check } from "lucide-react"
 import { motion } from "framer-motion"
 
 type Tab = "profile" | "notifications" | "security" | "appearance" | "billing"

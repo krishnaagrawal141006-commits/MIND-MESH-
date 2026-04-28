@@ -1,13 +1,13 @@
 "use client"
 
-import { useState, useCallback, useEffect } from "react"
+import { useState, useCallback } from "react"
 import { ArrowLeft, CheckCircle2, Circle, List, BrainCircuit, Share2, Download } from "lucide-react"
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { ReactFlow, Background, Controls, applyNodeChanges, applyEdgeChanges, NodeChange, EdgeChange, Node, Edge } from '@xyflow/react';
 import '@xyflow/react/dist/style.css';
 
-export default function MeetingPage({ params }: { params: { id: string } }) {
+export default function MeetingPage() {
   const [activeTab, setActiveTab] = useState<'summary' | 'tasks' | 'mindmap'>('mindmap')
   
   // Mock data that would normally come from the API
@@ -177,7 +177,7 @@ export default function MeetingPage({ params }: { params: { id: string } }) {
               fitView
               colorMode="dark"
             >
-              <Background color="#fff" gap={16} size={1} opacity={0.05} />
+              <Background color="rgba(255,255,255,0.05)" gap={16} size={1} />
               <Controls className="glass !border-white/10 !bg-white/5" />
             </ReactFlow>
           </div>

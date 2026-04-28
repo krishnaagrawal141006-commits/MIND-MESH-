@@ -2,7 +2,7 @@
 
 import { BrainCircuit, Clock, FileText, Upload, Video } from "lucide-react"
 import Link from "next/link"
-import { motion } from "framer-motion"
+
 
 export default function DashboardPage() {
   const recentMeetings = [
@@ -15,7 +15,7 @@ export default function DashboardPage() {
     <div className="space-y-8 max-w-5xl mx-auto">
       <div>
         <h1 className="text-3xl font-heading font-bold mb-2">Welcome back, Alex</h1>
-        <p className="text-white/60">Here's what happened while you were away.</p>
+        <p className="text-white/60">Here&apos;s what happened while you were away.</p>
       </div>
 
       <div className="grid md:grid-cols-3 gap-6">

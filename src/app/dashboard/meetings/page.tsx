@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { Clock, Video, FileText, Search, Filter, BrainCircuit } from "lucide-react"
+import { Clock, Video, FileText, Search, BrainCircuit } from "lucide-react"
 import Link from "next/link"
 import { motion } from "framer-motion"
 
@@ -82,7 +82,7 @@ export default function MeetingsPage() {
         {filtered.length === 0 ? (
           <div className="p-12 text-center text-white/40">
             <FileText className="w-8 h-8 mx-auto mb-3 opacity-40" />
-            <p>No meetings found matching "{search}"</p>
+            <p>No meetings found matching &ldquo;{search}&rdquo;</p>
           </div>
         ) : (
           filtered.map((meeting, i) => (

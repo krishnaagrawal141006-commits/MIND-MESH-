@@ -68,7 +68,7 @@ export default function LoginPage() {
         </form>
 
         <div className="mt-6 text-center text-sm text-white/60">
-          Don't have an account? <Link href="/signup" className="text-white hover:underline font-medium">Sign up</Link>
+          Don&apos;t have an account? <Link href="/signup" className="text-white hover:underline font-medium">Sign up</Link>
         </div>
       </div>
     </div>

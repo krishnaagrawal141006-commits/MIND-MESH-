@@ -142,7 +142,7 @@ export default function LandingPage() {
         <section id="features" className="py-24 container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">Everything you need to stay aligned</h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Upload any meeting, and we'll extract the exact information you need to move forward.</p>
+            <p className="text-white/60 max-w-2xl mx-auto">Upload any meeting, and we&apos;ll extract the exact information you need to move forward.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
